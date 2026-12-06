@@ -1,24 +1,24 @@
 filename,user,label,raw_path,wav_path,orig_duration
-881393__claus554__carc1.wav,claus554,car,data\raw\claus554\car\881393__claus554__carc1.wav,data\wav\claus554\car\881393__claus554__carc1.wav,5.304036281179139
-881394__claus554__carc10.wav,claus554,car,data\raw\claus554\car\881394__claus554__carc10.wav,data\wav\claus554\car\881394__claus554__carc10.wav,5.3520181405895695
-881395__claus554__carc11.wav,claus554,car,data\raw\claus554\car\881395__claus554__carc11.wav,data\wav\claus554\car\881395__claus554__carc11.wav,5.256009070294785
-881396__claus554__carc12.wav,claus554,car,data\raw\claus554\car\881396__claus554__carc12.wav,data\wav\claus554\car\881396__claus554__carc12.wav,5.3520181405895695
-881397__claus554__carc13.wav,claus554,car,data\raw\claus554\car\881397__claus554__carc13.wav,data\wav\claus554\car\881397__claus554__carc13.wav,5.256009070294785
-881398__claus554__carc14.wav,claus554,car,data\raw\claus554\car\881398__claus554__carc14.wav,data\wav\claus554\car\881398__claus554__carc14.wav,4.944036281179138
-881399__claus554__carc15.wav,claus554,car,data\raw\claus554\car\881399__claus554__carc15.wav,data\wav\claus554\car\881399__claus554__carc15.wav,5.256009070294785
-881400__claus554__carc16.wav,claus554,car,data\raw\claus554\car\881400__claus554__carc16.wav,data\wav\claus554\car\881400__claus554__carc16.wav,5.256009070294785
-881401__claus554__carc17.wav,claus554,car,data\raw\claus554\car\881401__claus554__carc17.wav,data\wav\claus554\car\881401__claus554__carc17.wav,5.232018140589569
-881402__claus554__carc18.wav,claus554,car,data\raw\claus554\car\881402__claus554__carc18.wav,data\wav\claus554\car\881402__claus554__carc18.wav,5.256009070294785
-881404__claus554__carc19.wav,claus554,car,data\raw\claus554\car\881404__claus554__carc19.wav,data\wav\claus554\car\881404__claus554__carc19.wav,5.3520181405895695
-881405__claus554__carc2.wav,claus554,car,data\raw\claus554\car\881405__claus554__carc2.wav,data\wav\claus554\car\881405__claus554__carc2.wav,5.3520181405895695
-881406__claus554__carc20.wav,claus554,car,data\raw\claus554\car\881406__claus554__carc20.wav,data\wav\claus554\car\881406__claus554__carc20.wav,5.304036281179139
-881407__claus554__carc3.wav,claus554,car,data\raw\claus554\car\881407__claus554__carc3.wav,data\wav\claus554\car\881407__claus554__carc3.wav,5.47201814058957
-881408__claus554__carc4.wav,claus554,car,data\raw\claus554\car\881408__claus554__carc4.wav,data\wav\claus554\car\881408__claus554__carc4.wav,5.424036281179139
-881409__claus554__carc5.wav,claus554,car,data\raw\claus554\car\881409__claus554__carc5.wav,data\wav\claus554\car\881409__claus554__carc5.wav,5.3520181405895695
-881410__claus554__carc6.wav,claus554,car,data\raw\claus554\car\881410__claus554__carc6.wav,data\wav\claus554\car\881410__claus554__carc6.wav,5.616009070294784
-881411__claus554__carc7.wav,claus554,car,data\raw\claus554\car\881411__claus554__carc7.wav,data\wav\claus554\car\881411__claus554__carc7.wav,5.1840362811791385
-881412__claus554__carc8.wav,claus554,car,data\raw\claus554\car\881412__claus554__carc8.wav,data\wav\claus554\car\881412__claus554__carc8.wav,5.376009070294785
-881413__claus554__carc9.wav,claus554,car,data\raw\claus554\car\881413__claus554__carc9.wav,data\wav\claus554\car\881413__claus554__carc9.wav,5.3520181405895695
+881393__claus554__carc1.wav,claus554,car,data\raw\claus554\car\881393__claus554__carc1.wav,data\wav\claus554\car\881393__claus554__carc1.wav,5.211156462585034
+881394__claus554__carc10.wav,claus554,car,data\raw\claus554\car\881394__claus554__carc10.wav,data\wav\claus554\car\881394__claus554__carc10.wav,5.2359183673469385
+881395__claus554__carc11.wav,claus554,car,data\raw\claus554\car\881395__claus554__carc11.wav,data\wav\claus554\car\881395__claus554__carc11.wav,5.139909297052154
+881396__claus554__carc12.wav,claus554,car,data\raw\claus554\car\881396__claus554__carc12.wav,data\wav\claus554\car\881396__claus554__carc12.wav,5.2359183673469385
+881397__claus554__carc13.wav,claus554,car,data\raw\claus554\car\881397__claus554__carc13.wav,data\wav\claus554\car\881397__claus554__carc13.wav,5.139909297052154
+881398__claus554__carc14.wav,claus554,car,data\raw\claus554\car\881398__claus554__carc14.wav,data\wav\claus554\car\881398__claus554__carc14.wav,4.827936507936508
+881399__claus554__carc15.wav,claus554,car,data\raw\claus554\car\881399__claus554__carc15.wav,data\wav\claus554\car\881399__claus554__carc15.wav,5.139909297052154
+881400__claus554__carc16.wav,claus554,car,data\raw\claus554\car\881400__claus554__carc16.wav,data\wav\claus554\car\881400__claus554__carc16.wav,5.139909297052154
+881401__claus554__carc17.wav,claus554,car,data\raw\claus554\car\881401__claus554__carc17.wav,data\wav\claus554\car\881401__claus554__carc17.wav,5.115918367346938
+881402__claus554__carc18.wav,claus554,car,data\raw\claus554\car\881402__claus554__carc18.wav,data\wav\claus554\car\881402__claus554__carc18.wav,5.139909297052154
+881404__claus554__carc19.wav,claus554,car,data\raw\claus554\car\881404__claus554__carc19.wav,data\wav\claus554\car\881404__claus554__carc19.wav,5.2359183673469385
+881405__claus554__carc2.wav,claus554,car,data\raw\claus554\car\881405__claus554__carc2.wav,data\wav\claus554\car\881405__claus554__carc2.wav,5.2359183673469385
+881406__claus554__carc20.wav,claus554,car,data\raw\claus554\car\881406__claus554__carc20.wav,data\wav\claus554\car\881406__claus554__carc20.wav,5.187936507936508
+881407__claus554__carc3.wav,claus554,car,data\raw\claus554\car\881407__claus554__carc3.wav,data\wav\claus554\car\881407__claus554__carc3.wav,5.355918367346939
+881408__claus554__carc4.wav,claus554,car,data\raw\claus554\car\881408__claus554__carc4.wav,data\wav\claus554\car\881408__claus554__carc4.wav,5.307936507936508
+881409__claus554__carc5.wav,claus554,car,data\raw\claus554\car\881409__claus554__carc5.wav,data\wav\claus554\car\881409__claus554__carc5.wav,5.2359183673469385
+881410__claus554__carc6.wav,claus554,car,data\raw\claus554\car\881410__claus554__carc6.wav,data\wav\claus554\car\881410__claus554__carc6.wav,5.499909297052154
+881411__claus554__carc7.wav,claus554,car,data\raw\claus554\car\881411__claus554__carc7.wav,data\wav\claus554\car\881411__claus554__carc7.wav,5.0679365079365075
+881412__claus554__carc8.wav,claus554,car,data\raw\claus554\car\881412__claus554__carc8.wav,data\wav\claus554\car\881412__claus554__carc8.wav,5.259909297052154
+881413__claus554__carc9.wav,claus554,car,data\raw\claus554\car\881413__claus554__carc9.wav,data\wav\claus554\car\881413__claus554__carc9.wav,5.2359183673469385
 882215__hazelthyd__car01.m4a,hazelthyd,car,data\raw\hazelthyd\car\882215__hazelthyd__car01.m4a,data\wav\hazelthyd\car\882215__hazelthyd__car01.wav,4.693333333333333
 882216__hazelthyd__car02.m4a,hazelthyd,car,data\raw\hazelthyd\car\882216__hazelthyd__car02.m4a,data\wav\hazelthyd\car\882216__hazelthyd__car02.wav,4.864036281179138
 882217__hazelthyd__car03.m4a,hazelthyd,car,data\raw\hazelthyd\car\882217__hazelthyd__car03.m4a,data\wav\hazelthyd\car\882217__hazelthyd__car03.wav,5.12
@@ -99,7 +99,7 @@ filename,user,label,raw_path,wav_path,orig_duration
 839238__michellelmm__tram10.wav,michellelmm,tram,data\raw\michellelmm\tram\839238__michellelmm__tram10.wav,data\wav\michellelmm\tram\839238__michellelmm__tram10.wav,5.422857142857143
 839239__michellelmm__tram11.wav,michellelmm,tram,data\raw\michellelmm\tram\839239__michellelmm__tram11.wav,data\wav\michellelmm\tram\839239__michellelmm__tram11.wav,5.422857142857143
 839240__michellelmm__tram12.wav,michellelmm,tram,data\raw\michellelmm\tram\839240__michellelmm__tram12.wav,data\wav\michellelmm\tram\839240__michellelmm__tram12.wav,5.422857142857143
-839241__michellelmm__tram13.wav,michellelmm,tram,data\raw\michellelmm\tram\839241__michellelmm__tram13.wav,data\wav\michellelmm\tram\839241__michellelmm__tram13.wav,5.422857142857143
+839241__michellelmm__tram13.wav,michellelmm,tram,data\raw\michellelmm\tram\839241__michellelmm__tram13.wav,data\wav\michellelmm\tram\839241__michellelmm__tram13.wav,5.399637188208617
 839242__michellelmm__tram14.wav,michellelmm,tram,data\raw\michellelmm\tram\839242__michellelmm__tram14.wav,data\wav\michellelmm\tram\839242__michellelmm__tram14.wav,5.422857142857143
 839243__michellelmm__tram15.wav,michellelmm,tram,data\raw\michellelmm\tram\839243__michellelmm__tram15.wav,data\wav\michellelmm\tram\839243__michellelmm__tram15.wav,5.422857142857143
 839244__michellelmm__tram16.wav,michellelmm,tram,data\raw\michellelmm\tram\839244__michellelmm__tram16.wav,data\wav\michellelmm\tram\839244__michellelmm__tram16.wav,5.422857142857143
@@ -113,18 +113,18 @@ filename,user,label,raw_path,wav_path,orig_duration
 839252__michellelmm__tram8.wav,michellelmm,tram,data\raw\michellelmm\tram\839252__michellelmm__tram8.wav,data\wav\michellelmm\tram\839252__michellelmm__tram8.wav,5.422857142857143
 839253__michellelmm__tram9.wav,michellelmm,tram,data\raw\michellelmm\tram\839253__michellelmm__tram9.wav,data\wav\michellelmm\tram\839253__michellelmm__tram9.wav,5.422857142857143
 839789__michellelmm__tram18.wav,michellelmm,tram,data\raw\michellelmm\tram\839789__michellelmm__tram18.wav,data\wav\michellelmm\tram\839789__michellelmm__tram18.wav,5.422857142857143
-839197__michellelmm__auto1.wav,michellelmm,car,data\raw\michellelmm\car\839197__michellelmm__auto1.wav,data\wav\michellelmm\car\839197__michellelmm__auto1.wav,5.161496598639456
-839198__michellelmm__auto10.wav,michellelmm,car,data\raw\michellelmm\car\839198__michellelmm__auto10.wav,data\wav\michellelmm\car\839198__michellelmm__auto10.wav,5.422857142857143
+839197__michellelmm__auto1.wav,michellelmm,car,data\raw\michellelmm\car\839197__michellelmm__auto1.wav,data\wav\michellelmm\car\839197__michellelmm__auto1.wav,5.138276643990929
+839198__michellelmm__auto10.wav,michellelmm,car,data\raw\michellelmm\car\839198__michellelmm__auto10.wav,data\wav\michellelmm\car\839198__michellelmm__auto10.wav,5.399637188208617
 839199__michellelmm__auto11.wav,michellelmm,car,data\raw\michellelmm\car\839199__michellelmm__auto11.wav,data\wav\michellelmm\car\839199__michellelmm__auto11.wav,5.422857142857143
 839200__michellelmm__auto12.wav,michellelmm,car,data\raw\michellelmm\car\839200__michellelmm__auto12.wav,data\wav\michellelmm\car\839200__michellelmm__auto12.wav,5.422857142857143
 839201__michellelmm__auto13.wav,michellelmm,car,data\raw\michellelmm\car\839201__michellelmm__auto13.wav,data\wav\michellelmm\car\839201__michellelmm__auto13.wav,5.422857142857143
-839202__michellelmm__auto14.wav,michellelmm,car,data\raw\michellelmm\car\839202__michellelmm__auto14.wav,data\wav\michellelmm\car\839202__michellelmm__auto14.wav,5.422857142857143
+839202__michellelmm__auto14.wav,michellelmm,car,data\raw\michellelmm\car\839202__michellelmm__auto14.wav,data\wav\michellelmm\car\839202__michellelmm__auto14.wav,5.399637188208617
 839203__michellelmm__auto2.wav,michellelmm,car,data\raw\michellelmm\car\839203__michellelmm__auto2.wav,data\wav\michellelmm\car\839203__michellelmm__auto2.wav,5.267301587301588
-839204__michellelmm__auto3.wav,michellelmm,car,data\raw\michellelmm\car\839204__michellelmm__auto3.wav,data\wav\michellelmm\car\839204__michellelmm__auto3.wav,5.077732426303855
+839204__michellelmm__auto3.wav,michellelmm,car,data\raw\michellelmm\car\839204__michellelmm__auto3.wav,data\wav\michellelmm\car\839204__michellelmm__auto3.wav,5.054512471655329
 839205__michellelmm__auto4.wav,michellelmm,car,data\raw\michellelmm\car\839205__michellelmm__auto4.wav,data\wav\michellelmm\car\839205__michellelmm__auto4.wav,5.077732426303855
 839206__michellelmm__auto5.wav,michellelmm,car,data\raw\michellelmm\car\839206__michellelmm__auto5.wav,data\wav\michellelmm\car\839206__michellelmm__auto5.wav,5.14
 839227__michellelmm__auto6.wav,michellelmm,car,data\raw\michellelmm\car\839227__michellelmm__auto6.wav,data\wav\michellelmm\car\839227__michellelmm__auto6.wav,5.116009070294784
-839228__michellelmm__auto7.wav,michellelmm,car,data\raw\michellelmm\car\839228__michellelmm__auto7.wav,data\wav\michellelmm\car\839228__michellelmm__auto7.wav,5.422857142857143
+839228__michellelmm__auto7.wav,michellelmm,car,data\raw\michellelmm\car\839228__michellelmm__auto7.wav,data\wav\michellelmm\car\839228__michellelmm__auto7.wav,5.399637188208617
 839229__michellelmm__auto8.wav,michellelmm,car,data\raw\michellelmm\car\839229__michellelmm__auto8.wav,data\wav\michellelmm\car\839229__michellelmm__auto8.wav,5.422857142857143
 839230__michellelmm__auto9.wav,michellelmm,car,data\raw\michellelmm\car\839230__michellelmm__auto9.wav,data\wav\michellelmm\car\839230__michellelmm__auto9.wav,5.422857142857143
 839790__michellelmm__auto15.wav,michellelmm,car,data\raw\michellelmm\car\839790__michellelmm__auto15.wav,data\wav\michellelmm\car\839790__michellelmm__auto15.wav,5.422857142857143
@@ -132,63 +132,63 @@ filename,user,label,raw_path,wav_path,orig_duration
 839792__michellelmm__auto17.wav,michellelmm,car,data\raw\michellelmm\car\839792__michellelmm__auto17.wav,data\wav\michellelmm\car\839792__michellelmm__auto17.wav,5.422857142857143
 839793__michellelmm__auto18.wav,michellelmm,car,data\raw\michellelmm\car\839793__michellelmm__auto18.wav,data\wav\michellelmm\car\839793__michellelmm__auto18.wav,5.422857142857143
 tram 1.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 1.m4a,data\wav\my_recordings\tram\tram 1.wav,6.272018140589569
-tram 10.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 10.m4a,data\wav\my_recordings\tram\tram 10.wav,5.76
-tram 11.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 11.m4a,data\wav\my_recordings\tram\tram 11.wav,5.824036281179138
-tram 12.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 12.m4a,data\wav\my_recordings\tram\tram 12.wav,5.376009070294785
-tram 13.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 13.m4a,data\wav\my_recordings\tram\tram 13.wav,5.632018140589569
-tram 14.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 14.m4a,data\wav\my_recordings\tram\tram 14.wav,5.632018140589569
-tram 15.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 15.m4a,data\wav\my_recordings\tram\tram 15.wav,5.248027210884354
-tram 16.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 16.m4a,data\wav\my_recordings\tram\tram 16.wav,5.376009070294785
-tram 17.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 17.m4a,data\wav\my_recordings\tram\tram 17.wav,6.1440362811791385
+tram 10.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 10.m4a,data\wav\my_recordings\tram\tram 10.wav,5.272380952380952
+tram 11.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 11.m4a,data\wav\my_recordings\tram\tram 11.wav,5.406077097505669
+tram 12.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 12.m4a,data\wav\my_recordings\tram\tram 12.wav,4.911609977324263
+tram 13.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 13.m4a,data\wav\my_recordings\tram\tram 13.wav,5.028299319727891
+tram 14.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 14.m4a,data\wav\my_recordings\tram\tram 14.wav,5.144399092970522
+tram 15.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 15.m4a,data\wav\my_recordings\tram\tram 15.wav,4.690748299319728
+tram 16.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 16.m4a,data\wav\my_recordings\tram\tram 16.wav,5.027709750566894
+tram 17.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 17.m4a,data\wav\my_recordings\tram\tram 17.wav,5.470657596371882
 tram 2.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 2.m4a,data\wav\my_recordings\tram\tram 2.wav,5.12
-tram 3.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 3.m4a,data\wav\my_recordings\tram\tram 3.wav,5.952018140589569
-tram 4.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 4.m4a,data\wav\my_recordings\tram\tram 4.wav,5.568027210884353
-tram 5.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 5.m4a,data\wav\my_recordings\tram\tram 5.wav,5.504036281179138
-tram 6.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 6.m4a,data\wav\my_recordings\tram\tram 6.wav,6.592018140589569
+tram 3.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 3.m4a,data\wav\my_recordings\tram\tram 3.wav,5.5108390022675735
+tram 4.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 4.m4a,data\wav\my_recordings\tram\tram 4.wav,5.126848072562359
+tram 5.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 5.m4a,data\wav\my_recordings\tram\tram 5.wav,5.086077097505669
+tram 6.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 6.m4a,data\wav\my_recordings\tram\tram 6.wav,5.941859410430839
 tram 7.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 7.m4a,data\wav\my_recordings\tram\tram 7.wav,6.336009070294785
-tram 8.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 8.m4a,data\wav\my_recordings\tram\tram 8.wav,5.952018140589569
-tram 9.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 9.m4a,data\wav\my_recordings\tram\tram 9.wav,6.08
-car 1.m4a,my_recordings,car,data\raw\my_recordings\car\car 1.m4a,data\wav\my_recordings\car\car 1.wav,5.568027210884353
-car 10.m4a,my_recordings,car,data\raw\my_recordings\car\car 10.m4a,data\wav\my_recordings\car\car 10.wav,4.778684807256236
-car 11.m4a,my_recordings,car,data\raw\my_recordings\car\car 11.m4a,data\wav\my_recordings\car\car 11.wav,5.248027210884354
-car 12.m4a,my_recordings,car,data\raw\my_recordings\car\car 12.m4a,data\wav\my_recordings\car\car 12.wav,5.632018140589569
-car 13.m4a,my_recordings,car,data\raw\my_recordings\car\car 13.m4a,data\wav\my_recordings\car\car 13.wav,5.44
-car 14.m4a,my_recordings,car,data\raw\my_recordings\car\car 14.m4a,data\wav\my_recordings\car\car 14.wav,5.1840362811791385
+tram 8.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 8.m4a,data\wav\my_recordings\tram\tram 8.wav,5.487619047619048
+tram 9.m4a,my_recordings,tram,data\raw\my_recordings\tram\tram 9.m4a,data\wav\my_recordings\tram\tram 9.wav,5.801360544217687
+car 1.m4a,my_recordings,car,data\raw\my_recordings\car\car 1.m4a,data\wav\my_recordings\car\car 1.wav,5.382267573696145
+car 10.m4a,my_recordings,car,data\raw\my_recordings\car\car 10.m4a,data\wav\my_recordings\car\car 10.wav,4.75546485260771
+car 11.m4a,my_recordings,car,data\raw\my_recordings\car\car 11.m4a,data\wav\my_recordings\car\car 11.wav,5.224807256235827
+car 12.m4a,my_recordings,car,data\raw\my_recordings\car\car 12.m4a,data\wav\my_recordings\car\car 12.wav,5.423038548752834
+car 13.m4a,my_recordings,car,data\raw\my_recordings\car\car 13.m4a,data\wav\my_recordings\car\car 13.wav,5.2542403628117915
+car 14.m4a,my_recordings,car,data\raw\my_recordings\car\car 14.m4a,data\wav\my_recordings\car\car 14.wav,4.99827664399093
 car 15.m4a,my_recordings,car,data\raw\my_recordings\car\car 15.m4a,data\wav\my_recordings\car\car 15.wav,6.528027210884353
-car 16.m4a,my_recordings,car,data\raw\my_recordings\car\car 16.m4a,data\wav\my_recordings\car\car 16.wav,5.056009070294785
-car 17.m4a,my_recordings,car,data\raw\my_recordings\car\car 17.m4a,data\wav\my_recordings\car\car 17.wav,5.44
-car 18.m4a,my_recordings,car,data\raw\my_recordings\car\car 18.m4a,data\wav\my_recordings\car\car 18.wav,5.056009070294785
+car 16.m4a,my_recordings,car,data\raw\my_recordings\car\car 16.m4a,data\wav\my_recordings\car\car 16.wav,4.84702947845805
+car 17.m4a,my_recordings,car,data\raw\my_recordings\car\car 17.m4a,data\wav\my_recordings\car\car 17.wav,5.231020408163265
+car 18.m4a,my_recordings,car,data\raw\my_recordings\car\car 18.m4a,data\wav\my_recordings\car\car 18.wav,4.452290249433107
 car 19.m4a,my_recordings,car,data\raw\my_recordings\car\car 19.m4a,data\wav\my_recordings\car\car 19.wav,5.1840362811791385
-car 2.m4a,my_recordings,car,data\raw\my_recordings\car\car 2.m4a,data\wav\my_recordings\car\car 2.wav,4.544036281179138
-car 20.m4a,my_recordings,car,data\raw\my_recordings\car\car 20.m4a,data\wav\my_recordings\car\car 20.wav,5.248027210884354
-car 3.m4a,my_recordings,car,data\raw\my_recordings\car\car 3.m4a,data\wav\my_recordings\car\car 3.wav,4.992018140589569
+car 2.m4a,my_recordings,car,data\raw\my_recordings\car\car 2.m4a,data\wav\my_recordings\car\car 2.wav,3.9403174603174604
+car 20.m4a,my_recordings,car,data\raw\my_recordings\car\car 20.m4a,data\wav\my_recordings\car\car 20.wav,4.992607709750567
+car 3.m4a,my_recordings,car,data\raw\my_recordings\car\car 3.m4a,data\wav\my_recordings\car\car 3.wav,4.899138321995465
 car 4.m4a,my_recordings,car,data\raw\my_recordings\car\car 4.m4a,data\wav\my_recordings\car\car 4.wav,5.632018140589569
-car 5.m4a,my_recordings,car,data\raw\my_recordings\car\car 5.m4a,data\wav\my_recordings\car\car 5.wav,5.568027210884353
-car 6.m4a,my_recordings,car,data\raw\my_recordings\car\car 6.m4a,data\wav\my_recordings\car\car 6.wav,5.44
+car 5.m4a,my_recordings,car,data\raw\my_recordings\car\car 5.m4a,data\wav\my_recordings\car\car 5.wav,5.405487528344671
+car 6.m4a,my_recordings,car,data\raw\my_recordings\car\car 6.m4a,data\wav\my_recordings\car\car 6.wav,5.231020408163265
 car 7.m4a,my_recordings,car,data\raw\my_recordings\car\car 7.m4a,data\wav\my_recordings\car\car 7.wav,5.248027210884354
-car 8.m4a,my_recordings,car,data\raw\my_recordings\car\car 8.m4a,data\wav\my_recordings\car\car 8.wav,5.248027210884354
+car 8.m4a,my_recordings,car,data\raw\my_recordings\car\car 8.m4a,data\wav\my_recordings\car\car 8.wav,5.039047619047619
 car 9.m4a,my_recordings,car,data\raw\my_recordings\car\car 9.m4a,data\wav\my_recordings\car\car 9.wav,5.376009070294785
-775046__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775046__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775046__otto_hamalainen__tram-accelerating.wav,7.59297052154195
-775047__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775047__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775047__otto_hamalainen__tram-accelerating.wav,8.452063492063493
-775048__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775048__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775048__otto_hamalainen__tram-accelerating.wav,6.989206349206349
-775049__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775049__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775049__otto_hamalainen__tram-accelerating.wav,6.408707482993197
-775050__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775050__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775050__otto_hamalainen__tram-accelerating.wav,6.617732426303855
+775046__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775046__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775046__otto_hamalainen__tram-accelerating.wav,7.569750566893424
+775047__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775047__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775047__otto_hamalainen__tram-accelerating.wav,8.428843537414966
+775048__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775048__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775048__otto_hamalainen__tram-accelerating.wav,6.965986394557823
+775049__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775049__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775049__otto_hamalainen__tram-accelerating.wav,6.3854875283446715
+775050__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775050__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775050__otto_hamalainen__tram-accelerating.wav,6.594512471655329
 775051__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775051__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775051__otto_hamalainen__tram-accelerating.wav,5.716643990929705
 775052__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775052__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775052__otto_hamalainen__tram-accelerating.wav,5.400272108843537
 775053__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775053__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775053__otto_hamalainen__tram-accelerating.wav,5.655011337868481
 775054__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775054__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775054__otto_hamalainen__tram-accelerating.wav,5.771292517006803
 775055__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775055__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775055__otto_hamalainen__tram-accelerating.wav,5.887891156462585
-775056__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775056__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775056__otto_hamalainen__tram-accelerating.wav,6.5016326530612245
-775057__otto_hamalainen__tram-passing.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775057__otto_hamalainen__tram-passing.wav,data\wav\otto_hamalainen\tram\775057__otto_hamalainen__tram-passing.wav,5.410294784580499
-775058__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775058__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775058__otto_hamalainen__tram-arriving.wav,5.805034013605442
-775059__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775059__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775059__otto_hamalainen__tram-arriving.wav,6.408707482993197
+775056__otto_hamalainen__tram-accelerating.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775056__otto_hamalainen__tram-accelerating.wav,data\wav\otto_hamalainen\tram\775056__otto_hamalainen__tram-accelerating.wav,6.478412698412699
+775057__otto_hamalainen__tram-passing.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775057__otto_hamalainen__tram-passing.wav,data\wav\otto_hamalainen\tram\775057__otto_hamalainen__tram-passing.wav,5.387074829931973
+775058__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775058__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775058__otto_hamalainen__tram-arriving.wav,5.7818140589569165
+775059__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775059__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775059__otto_hamalainen__tram-arriving.wav,6.3854875283446715
 775060__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775060__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775060__otto_hamalainen__tram-arriving.wav,5.934195011337868
-775061__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775061__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775061__otto_hamalainen__tram-arriving.wav,7.500090702947846
-775062__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775062__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775062__otto_hamalainen__tram-arriving.wav,6.989206349206349
-775063__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775063__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775063__otto_hamalainen__tram-arriving.wav,7.314331065759637
-775064__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775064__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775064__otto_hamalainen__tram-arriving.wav,6.455147392290249
+775061__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775061__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775061__otto_hamalainen__tram-arriving.wav,7.476870748299319
+775062__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775062__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775062__otto_hamalainen__tram-arriving.wav,6.965986394557823
+775063__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775063__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775063__otto_hamalainen__tram-arriving.wav,7.291111111111111
+775064__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775064__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775064__otto_hamalainen__tram-arriving.wav,6.431927437641724
 775065__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775065__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775065__otto_hamalainen__tram-arriving.wav,5.805759637188209
-775076__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775076__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775076__otto_hamalainen__tram-arriving.wav,5.46390022675737
+775076__otto_hamalainen__tram-arriving.wav,otto_hamalainen,tram,data\raw\otto_hamalainen\tram\775076__otto_hamalainen__tram-arriving.wav,data\wav\otto_hamalainen\tram\775076__otto_hamalainen__tram-arriving.wav,5.440680272108843
 770599__ronikn__tram_duo1.wav,ronikn,tram,data\raw\ronikn\tram\770599__ronikn__tram_duo1.wav,data\wav\ronikn\tram\770599__ronikn__tram_duo1.wav,6.058684807256236
 770600__ronikn__tram_duo2.wav,ronikn,tram,data\raw\ronikn\tram\770600__ronikn__tram_duo2.wav,data\wav\ronikn\tram\770600__ronikn__tram_duo2.wav,6.058684807256236
 770601__ronikn__tram_duo3.wav,ronikn,tram,data\raw\ronikn\tram\770601__ronikn__tram_duo3.wav,data\wav\ronikn\tram\770601__ronikn__tram_duo3.wav,6.058684807256236
